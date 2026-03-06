@@ -171,10 +171,10 @@ export default function LandingPage() {
           tagAnimation="slide-up"
           testimonials={[
             {
-              id: "1",              name: "María González",              handle: "Gran Canaria",              testimonial: "La comida es extraordinaria, la presentación impecable y el servicio excepcional. Es como viajar a China sin salir de la isla. ¡Volveremos seguro!",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiley-business-woman_23-2148603029.jpg",              imageAlt: "María González"
+              id: "1",              name: "María González",              handle: "Gran Canaria",              testimonial: "La comida es extraordinaria, la presentación impecable y el servicio excepcional. Es como viajar a China sin salir de la isla. ¡Volveremos seguro!",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiley-business-woman_23-2148603029.jpg?_wi=1",              imageAlt: "María González"
             },
             {
-              id: "2",              name: "Carlos Rodríguez",              handle: "Chef Profesional",              testimonial: "Como chef, reconozco la calidad de las técnicas culinarias. El pato pekinés es simplemente perfecto. Mis felicitaciones al equipo de cocina.",              imageSrc: "http://img.b2bpic.net/free-photo/young-co-worker-spending-time-office_23-2149328287.jpg",              imageAlt: "Carlos Rodríguez"
+              id: "2",              name: "Carlos Rodríguez",              handle: "Chef Profesional",              testimonial: "Como chef, reconozco la calidad de las técnicas culinarias. El pato pekinés es simplemente perfecto. Mis felicitaciones al equipo de cocina.",              imageSrc: "http://img.b2bpic.net/free-photo/young-co-worker-spending-time-office_23-2149328287.jpg?_wi=1",              imageAlt: "Carlos Rodríguez"
             },
             {
               id: "3",              name: "Laura Martínez",              handle: "Crítica Gastronómica",              testimonial: "Un restaurante que respeta la tradición culinaria china. Cada plato cuenta una historia. Recomendado sin reservas para amantes de la auténtica cocina oriental.",              imageSrc: "http://img.b2bpic.net/free-photo/closeup-smiling-beautiful-adult-businesswoman_1262-1760.jpg",              imageAlt: "Laura Martínez"
@@ -189,10 +189,10 @@ export default function LandingPage() {
               id: "6",              name: "Antonio Díaz",              handle: "Especialista Culinario",              testimonial: "Un ejemplo de cómo preservar la autenticidad culinaria. Los maestros chefs dominan cada técnica con maestría. Digno de reconocimiento profesional.",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-smiling-blonde-businesswoman-formal-dressed-isolated-dark-textured-background_613910-4617.jpg",              imageAlt: "Antonio Díaz"
             },
             {
-              id: "7",              name: "Elena Wong",              handle: "Descendiente de Chinos",              testimonial: "Mi familia es originaria de Cantón y este restaurante captura los sabores auténticos que recuerdo de la infancia. ¡Bravo al equipo!",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiley-business-woman_23-2148603029.jpg",              imageAlt: "Elena Wong"
+              id: "7",              name: "Elena Wong",              handle: "Descendiente de Chinos",              testimonial: "Mi familia es originaria de Cantón y este restaurante captura los sabores auténticos que recuerdo de la infancia. ¡Bravo al equipo!",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiley-business-woman_23-2148603029.jpg?_wi=2",              imageAlt: "Elena Wong"
             },
             {
-              id: "8",              name: "Ricardo Morales",              handle: "Viajero Gastronómico",              testimonial: "He viajado a China tres veces y este restaurante rivaliza con los mejores establecimientos que visité. Simplemente excepcional y muy recomendado.",              imageSrc: "http://img.b2bpic.net/free-photo/young-co-worker-spending-time-office_23-2149328287.jpg",              imageAlt: "Ricardo Morales"
+              id: "8",              name: "Ricardo Morales",              handle: "Viajero Gastronómico",              testimonial: "He viajado a China tres veces y este restaurante rivaliza con los mejores establecimientos que visité. Simplemente excepcional y muy recomendado.",              imageSrc: "http://img.b2bpic.net/free-photo/young-co-worker-spending-time-office_23-2149328287.jpg?_wi=2",              imageAlt: "Ricardo Morales"
             }
           ]}
           animationType="slide-up"
